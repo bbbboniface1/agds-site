@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #ff6a00;
+  --dark: #0b1b2b;
+  --dark-secondary: #13293d;
+  --light: #f8fafc;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --border: #e2e8f0;
+  --container-max: 1200px;
+  --section-y: 80px;
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme="dark"] {
+  --light: #081320;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --border: #1e293b;
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-dark: var(--dark);
+  --color-dark-secondary: var(--dark-secondary);
+  --color-light: var(--light);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--light);
+  color: var(--text-primary);
+  font-family: var(--font-inter), Arial, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container-app {
+  width: min(var(--container-max), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.section-app {
+  padding-block: var(--section-y);
+}
